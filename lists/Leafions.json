@@ -105,6 +105,14 @@
             "enabled": "true"
         },
         {
+            "trigger_word": "yuck",
+            "sound": "https://pub-c49a4bdf348c4d8a9f4415aa3a1551c4.r2.dev/Barf.ogg",
+            "volume": 0.3,
+            "chance": "100%",
+            "trigger_cooldown": 0,
+            "enabled": "false"
+        },
+        {
             "trigger_word": "GLORPSHIT",
             "sound": "https://pub-c49a4bdf348c4d8a9f4415aa3a1551c4.r2.dev/GLORPSHIT.ogg",
             "volume": 0.2,
